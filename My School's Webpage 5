@@ -1,0 +1,96 @@
+<html>
+    <head>
+        <title>MY SCHOOL'S WEBPAGE</title>
+    </head>
+    <body>
+        <header>
+           <h1><strong><b> My School's Webpage</b></strong></h1>
+        </header>
+        <h2>
+            My school's name is <i>Government Girls High School, Zafarwal.</i><br>
+            It is located in <i>Zafarwal, Punjab.</i><br>
+            There are <i>19 classrooms</i>  in our school.<br>
+            There are five Grades in our school (Grade 6, Grade 7, Grade 8, Grade 9, Grade 10.)<br>
+            There are four sections in each Grade in our school(A<sup>*</sup>, A, B and C).<br>
+        </h2>
+         <h2><mark>Subjects and their Teachers</h2></mark>
+             <table border="6">
+            <tr>
+                <th>   Subjects   </th>
+                <th>   Teachers   </th>
+                <th>    Age     </th>
+            </tr>
+            <tr>
+                <td>Mathematics</td>
+                <td>Miss Naila</td>
+                <td>31 years</td>
+            </tr>
+            <tr>
+                <td>English</td>
+                <td>Miss Saliha</td>
+                <td>35 years</td>
+            </tr>
+            <tr>
+                <td>Science</td>
+                <td>Miss Tayeba</td>
+                <td>36 years</td>
+            </tr>
+            <tr>
+                <td>Computer</td>
+                <td>Miss Sumera</td>
+                <td>33 years</td>
+            </tr>
+            <tr>
+                <td>Urdu</td>
+                <td>Miss Shahida</td>
+                <td>39 years</td>
+            </tr>
+        </table>
+        <h2>
+            <mark>School's Information</mark>
+        </h2>
+        <a href="https://locator.eduportalbd.com/global/pk/details.php?ins=26533">Click Here</a>
+      <h2>
+        <mark>Lectures</mark>
+      </h2>
+        <ol>
+        <h2>
+            <li>Mathematics</li>
+            <li>English</li>
+            <li>Science</li>
+            <li>Computer</li>
+            <li>Islamiyat</li>
+            <li>Urdu</li>
+        </h2>
+       </ol>
+       <h2>
+        <mark>Pic of my School</mark>
+       </h2>
+       <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsrWrvguzmEJDR9sHMMXADBN_8-N1XZAAHgA&s" alt="GGHS Zafarwal" width="500" height="300">
+       <h2>
+        <mark>School Manners</mark>
+       </h2>
+       <iframe width="560" height="315" src="https://www.youtube.com/embed/rhgQTy4FJ-A?si=d9mGKiRX8_I5Ujyw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+       <h2>Registeration form for entry in School</h2> <form>
+            <label>Name</label><br>
+            <input type="text" id="Name"><br>
+            <label>Email ID</label><br>
+            <input type="text" id="Email"><br>
+            <label>Contact Number</label><br>
+            <input type="password"><br>
+            <label>Gender</label><br>
+            <input type="radio" id="Female" Name="Gender" value="Female">Female<br>
+            <input type="radio" id="Male" Name="Gender" value="Male">Male<br>
+            <label>Favourite Subject</label><br>
+            <input type="checkbox" id="English" Name="Subject" value="English">English<br>
+            <input type="checkbox" id="Mathematics" Name="Subject" value="Mathematics">Mathematics<br>
+            <input type="checkbox" id="Urdu" Name="Subject" value="Urdu">Urdu<br>
+            <input type="checkbox" id="Science" Name="Subject" value="Science">Science<br>
+            <input type="submit">
+        </form>
+    </body>
+    <footer>
+        Information about GGHS Zafarwal
+    </footer>
+
+</html>
